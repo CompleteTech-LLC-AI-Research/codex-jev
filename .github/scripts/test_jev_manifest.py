@@ -104,7 +104,10 @@ class UnsupportedCombinationTests(unittest.TestCase):
         manifest["patches"][0]["file"] = missing_path
         errors = jev_manifest.validate_manifest(manifest, repo_root=REPO_ROOT)
         self.assertTrue(
-            any(error.startswith("E_PATCH_HASH:") and missing_path in error for error in errors),
+            any(
+                error.startswith("E_PATCH_HASH:") and missing_path in error
+                for error in errors
+            ),
             errors,
         )
 
