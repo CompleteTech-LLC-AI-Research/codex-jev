@@ -1,0 +1,116 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Lightweight coding agent that runs in your terminal",
+   "icon_sha256": "cbe069b520e40b503fa4a9afeb80a90880554a1fd25a37d50bf9802eab371b03",
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "override_sha256": null,
+   "owner": "CompleteTech-LLC-AI-Research",
+   "repo": "codex-jev",
+   "topics": [
+    "codex",
+    "coding-agent",
+    "jev",
+    "rust"
+   ],
+   "type": "fork",
+   "visibility": "public"
+  },
+  "missing": [
+   "file:docs/images/card.svg",
+   "generation:docs/images/banner.png",
+   "record:docs/images/card.svg",
+   "staged:docs/images/banner.png"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "a79449753add06c722eec64035cc6c1cb26e18e682299c01f9fb0c775a28ea4e"
+   },
+   "docs/images/banner.png": {
+    "sha256": "9f53ef348860d1c1bd87aeeea55fd9f2d70d3bae7cd32deadbb4dc24cf130cb3"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 55348,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      99.5,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Node.js"
+    },
+    {
+     "box": [
+      631.5,
+      243.0,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Docker"
+    },
+    {
+     "box": [
+      739.6,
+      243.0,
+      122.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Runbooks"
+    }
+   ],
+   "fingerprint": "92a0dc89b36f768e46a0f1a6c9b234b1f0eb47b1fcbf1b564d7d7084ff156c57",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1376212308,
+   "scale": 1,
+   "sha256": "9f53ef348860d1c1bd87aeeea55fd9f2d70d3bae7cd32deadbb4dc24cf130cb3",
+   "staged_description": {
+    "live_description_sha256": "3671ab8f3e67d8937a46c32d7088d071632ab3b1ba3f1b45cca5e5a6ae79ac31",
+    "sha256": "b49ea90cd06748a25cc734d0c918ff61167cb58e72f685d55133a86d43a865c9",
+    "text": "Fork of openai/codex with local changes."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "10768e17d8bc97f2363db8f396a178188f85eeca580382459fb53d39ccc3e1ef",
+  "first_run_at": "2026-11-30T15:11:11Z",
+  "last_changed_at": "2026-11-30T15:11:11Z",
+  "last_run_at": "2026-11-30T15:11:11Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC-AI-Research/codex-jev",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
